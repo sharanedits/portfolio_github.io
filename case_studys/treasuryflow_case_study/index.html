@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TreasuryFlow — UX Case Study | Venkata Sai Sharan Mangapati</title>
+<meta name="description" content="TreasuryFlow case study — designing an enterprise treasury command center for cash visibility, payment approvals, and liquidity risk. UX/UI design by Venkata Sai Sharan Mangapati." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../css/style.css" />
+<link rel="stylesheet" href="../../css/case-study.css" />
+</head>
+<body>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header">
+  <a class="back-btn" href="../../index.html#projects" aria-label="Back to portfolio">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5m0 0l6-6m-6 6l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <div class="nav-pill">
+    <a class="brand" href="../../index.html">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="7" r="2.4" fill="currentColor"/>
+        <circle cx="7" cy="15" r="2.4" fill="currentColor"/>
+        <circle cx="17" cy="15" r="2.4" fill="currentColor"/>
+      </svg>
+      Sharan
+    </a>
+    <a class="btn btn-dark btn-sm" href="../../index.html#contact">Let's talk</a>
+  </div>
+
+  <div class="status-pill">
+    <span class="status-dot" aria-hidden="true"></span>
+    Open to Full-Time Opportunities
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="cs-hero">
+  <p class="cs-kicker mono">Case Study 01 — Enterprise SaaS · Fintech</p>
+  <h1>TreasuryFlow</h1>
+  <p class="cs-tagline">A treasury command center for cash visibility, payment approvals, and liquidity risk.</p>
+  <p class="cs-intro mono">
+    TreasuryFlow is a B2B finance platform concept for treasury teams that monitor cash balances,
+    forecast liquidity, manage payments, approve high-risk disbursements, and maintain access
+    control across global accounts — all from one calm, decision-focused workspace.
+  </p>
+</section>
+
+<div class="cs-meta">
+  <div class="cs-meta-item">
+    <p class="k mono">Role</p>
+    <p class="v">UX/UI &amp; Product Designer</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Platform</p>
+    <p class="v">Enterprise Web Application</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Type</p>
+    <p class="v">Product Design Concept</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Tools</p>
+    <p class="v">Figma</p>
+  </div>
+</div>
+
+<div class="cs-hero-shot">
+  <div class="cs-frame">
+    <img src="approvals.png" alt="TreasuryFlow treasury dashboard showing total cash balance, pending approvals, risk alerts, cash inflow vs outflow chart, low-balance warnings and upcoming payments" />
+  </div>
+  <p class="cs-caption mono">The treasury dashboard — the command center of TreasuryFlow.</p>
+</div>
+
+<!-- ======================= SNAPSHOT ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Project Snapshot <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">From treasury data to treasury decisions</h2>
+  </div>
+
+  <div class="cs-snapshot">
+    <div class="cs-prose">
+      <p>
+        Treasury work is high stakes, time sensitive, and often spread across disconnected tools.
+        A treasury admin may need to check balances in one system, review payment files in another,
+        verify vendors manually, export reports from spreadsheets — and still make decisions fast
+        enough to avoid late payments or cash shortfalls.
+      </p>
+      <p>
+        My goal was to design a product experience that feels calm, structured, and decision-focused.
+        Instead of a dashboard that only displays data, TreasuryFlow helps users understand what needs
+        attention, why it matters, and what action to take next.
+      </p>
+      <p class="cs-chip-title mono">What I designed</p>
+      <div class="cs-chips">
+        <span>Treasury Dashboard</span>
+        <span>Payments Management</span>
+        <span>Approval Workflow</span>
+        <span>Cash Flow Forecast</span>
+        <span>Reports Center</span>
+        <span>Roles &amp; Permissions</span>
+        <span>Prototype Flow</span>
+      </div>
+    </div>
+
+    <dl class="cs-facts">
+      <div class="cs-fact">
+        <dt class="k mono">Product</dt>
+        <dd class="v">TreasuryFlow — global treasury management</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Primary users</dt>
+        <dd class="v">Treasury admins, finance operations, payment approvers, controllers, CFO office</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Core workflow</dt>
+        <dd class="v">Monitor cash position → identify risk → manage payments → approve transactions → forecast liquidity → review reports</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Focus areas</dt>
+        <dd class="v">Dashboards, approvals UX, risk intelligence, forecasting, governance</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ======================= PROBLEM ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">The Problem <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Context, not data, is the bottleneck</h2>
+    </div>
+
+    <div class="cs-prose">
+      <p>
+        Treasury teams make sure money is available at the right time, in the right account, for the
+        right obligations. That sounds simple until the work becomes global. In a real finance
+        environment, treasury users are dealing with:
+      </p>
+    </div>
+
+    <ul class="cs-bullets">
+      <li>Multiple bank accounts and entities across regions</li>
+      <li>Vendor payments, payroll, and rent obligations on different cycles</li>
+      <li>Incoming receivables with uncertain timing</li>
+      <li>Approval rules for high-value transactions</li>
+      <li>Risk checks — duplicate invoices, vendor validation, budget limits</li>
+      <li>Compliance needs such as audit trails and role separation</li>
+    </ul>
+
+    <div class="cs-prose">
+      <p>
+        The biggest challenge is not the amount of data. It is the amount of context required before
+        making a decision. An approver cannot approve a payment just because the amount looks correct —
+        they need vendor trust, budget fit, duplicate checks, prior reviews, and the downstream cash impact.
+      </p>
+    </div>
+
+    <blockquote class="cs-quote">
+      Finance teams need a faster and safer way to move from treasury data to treasury decisions.
+      <span class="mono">— The core problem TreasuryFlow is designed around</span>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ======================= WHY IT MATTERS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Why It Matters <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">The UX has to support judgment</h2>
+  </div>
+
+  <div class="cs-prose" style="max-width:720px; margin-bottom:36px;">
+    <p>
+      Treasury mistakes are expensive — a delayed vendor payment damages relationships, a missed
+      liquidity issue creates a shortfall, a weak approval process exposes the company to fraud.
+      Many dashboards show information; TreasuryFlow was designed to answer the practical questions
+      behind every treasury decision:
+    </p>
+  </div>
+
+  <ul class="cs-questions">
+    <li><span class="mono">Q1</span>How much cash do we have?</li>
+    <li><span class="mono">Q2</span>What needs approval today?</li>
+    <li><span class="mono">Q3</span>Which payments are risky?</li>
+    <li><span class="mono">Q4</span>Are we projected to fall below a liquidity threshold?</li>
+    <li><span class="mono">Q5</span>Which receivables and payables are driving the forecast?</li>
+    <li><span class="mono">Q6</span>Can we prove what happened later through an audit trail?</li>
+  </ul>
+</section>
+
+<!-- ======================= DESIGN GOALS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Design Goals <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Five goals defined before the first screen</h2>
+  </div>
+
+  <div class="cs-rows">
+    <div class="cs-row">
+      <span class="num mono">01</span>
+      <h3>Make the financial state easy to scan</h3>
+      <p>Large KPI cards, clear labels, and strong hierarchy show total cash, pending approvals, and risk alerts within seconds of landing.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">02</span>
+      <h3>Turn risk into action</h3>
+      <p>Low-balance warnings, liquidity deficit alerts, and risk scores are surfaced right next to the decision point — never buried in a table.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">03</span>
+      <h3>Support real treasury workflows</h3>
+      <p>Operational patterns throughout: payment tables, CSV upload, approval queues, invoice previews, permissions, audit logs, and exports.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">04</span>
+      <h3>Build trust through transparency</h3>
+      <p>The interface explains why it recommends caution — duplicate checks, budget checks, verified IBAN routing, and known vendor history.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">05</span>
+      <h3>Keep the interface calm</h3>
+      <p>A restrained enterprise style: dark navigation, light content surfaces, structured cards, and semantic color only where it communicates status or risk.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TARGET USERS ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Target Users <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Four roles, one shared workspace</h2>
+    </div>
+
+    <div class="cs-cards">
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Overview + detail</p>
+        <h3>Treasury Admin</h3>
+        <p>Monitors the overall cash position, reviews risk alerts, manages payment workflows, and keeps treasury operations moving. Needs a high-level overview with quick access to details.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Decision context</p>
+        <h3>Payment Approver</h3>
+        <p>Reviews pending payments and decides whether to approve, reject, or flag. Needs transaction context, vendor confidence, invoice details, and internal checks in one place.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Operational control</p>
+        <h3>Finance Operations</h3>
+        <p>Manages vendor disbursements, uploads payment batches, monitors payment statuses, and follows up on processing issues day to day.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Governance</p>
+        <h3>System Admin / Controller</h3>
+        <p>Manages roles, permissions, governance rules, and audit history. Cares about control, compliance, and clear separation of responsibility.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= KEY INSIGHTS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Key UX Insights <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">What shaped the design direction</h2>
+  </div>
+
+  <div class="cs-cards">
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 01</p>
+      <h3>Users need decision context, not more data</h3>
+      <p>An approver needs more than an amount and a vendor name — risk signals, invoice evidence, budget checks, and duplicate checks belong together. This shaped the Payment Approvals screen.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 02</p>
+      <h3>Forecasts should show consequences</h3>
+      <p>A cash flow line chart is helpful, but users need to know whether it requires action. The forecast pairs a low-balance alert and projected deficit with a mitigation button.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 03</p>
+      <h3>Enterprise users need stable navigation</h3>
+      <p>Treasury users move constantly between dashboard, payments, approvals, forecast, reports, and settings. A persistent left sidebar keeps the product predictable.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 04</p>
+      <h3>Governance is part of the experience</h3>
+      <p>Permissions, role separation, and audit logs protect money movement — so the roles screen includes governance rules and an audit log, not only a user table.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= INFORMATION ARCHITECTURE ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">Information Architecture <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Navigation aligned with user intent</h2>
+  </div>
+
+  <ul class="cs-ia">
+    <li><span class="num mono">01</span><h4>Dashboard</h4><p>Monitor cash, alerts, and upcoming obligations</p></li>
+    <li><span class="num mono">02</span><h4>Payments</h4><p>Manage vendor disbursements and statuses</p></li>
+    <li><span class="num mono">03</span><h4>Approvals</h4><p>Review high-risk or pending payments</p></li>
+    <li><span class="num mono">04</span><h4>Forecast</h4><p>Project liquidity and future shortfalls</p></li>
+    <li><span class="num mono">05</span><h4>Reports</h4><p>Review summaries and export reports</p></li>
+    <li><span class="num mono">06</span><h4>Settings</h4><p>Users, roles, governance, audit history</p></li>
+  </ul>
+</section>
+
+<!-- ======================= PROTOTYPE FLOW ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Prototype Flow <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">A product flow, not isolated screens</h2>
+    </div>
+
+    <div class="cs-prose">
+      <p>
+        The prototype map shows how the major screens connect: login leads into the dashboard, which
+        branches into payments, approvals, forecast, reports, and settings. Payments connect to approval
+        and transaction detail workflows, and forecasting loops back into risk and mitigation decisions.
+      </p>
+    </div>
+
+    <div class="cs-flow-grid" style="margin-top:36px;">
+      <div>
+        <div class="cs-frame">
+          <img src="flow.png" alt="Figma prototype flow map connecting login, dashboard, payments, approvals, forecast, reports, transaction details, and roles screens" />
+        </div>
+        <p class="cs-caption mono">The Figma prototype map connecting every major product area.</p>
+      </div>
+      <div>
+        <div class="cs-frame">
+          <img src="login.png" alt="TreasuryFlow secure sign-in screen with corporate credentials and SAML single sign-on" />
+        </div>
+        <p class="cs-caption mono">Entry point — secure sign-in with SSO support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FINAL DESIGN ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Final Design <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Six screens, one connected workflow</h2>
+  </div>
+
+  <!-- 1. Dashboard -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">01</span>
+      <div>
+        <h3>Treasury Dashboard</h3>
+        <p>
+          The command center answers the first question a treasury admin asks: "What needs my attention
+          right now?" KPI cards surface total cash, pending approvals, and risk alerts; a combined
+          bar-and-line chart makes inflow versus outflow visible at a glance; and action panels connect
+          monitoring directly to execution.
+        </p>
+      </div>
+    </div>
+    <div class="cs-frame">
+      <img src="approvals.png" alt="TreasuryFlow dashboard with KPI cards for total cash balance, pending approvals and risk alerts, plus cash inflow vs outflow chart, low-balance warnings and upcoming payments panels" />
+    </div>
+    <ul class="cs-decisions">
+      <li>Large KPI cards make the current financial state easy to scan.</li>
+      <li>Risk alerts use red only where urgency is genuinely needed.</li>
+      <li>The upcoming payments panel connects visibility to payment execution.</li>
+      <li>"Authorize Batch Release" gives a clear path from monitoring to action.</li>
+    </ul>
+  </article>
+
+  <!-- 2. Payments -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">02</span>
+      <div>
+        <h3>Payments Management</h3>
+        <p>
+          Operational control for vendor disbursements: date, vendor, and status filters over a recent
+          disbursements table, with bulk CSV upload and single payment creation side by side. Summary
+          cards for outflow, pending approvals, and payment accuracy provide context without
+          interrupting the task.
+        </p>
+      </div>
+    </div>
+    <div class="cs-frame">
+      <img src="payments.png" alt="TreasuryFlow payments management screen with filters, recent disbursements table, bulk CSV upload, new single payment action and summary cards" />
+    </div>
+    <ul class="cs-decisions">
+      <li>Filters sit above the table because payment review starts with narrowing the dataset.</li>
+      <li>Statuses use labels — cleared, processing, scheduled — so users never rely on color alone.</li>
+      <li>Bulk upload and single payment are visually separated to support two distinct workflows.</li>
+      <li>Summary cards below the table add context without breaking the review flow.</li>
+    </ul>
+  </article>
+
+  <!-- 3. Approvals -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">03</span>
+      <div>
+        <h3>Payment Approvals</h3>
+        <p>
+          The decision moment — and the strongest workflow in the product. The approval queue, transaction
+          overview, risk intelligence score, vendor and routing validation, internal flags, and a live
+          invoice preview are brought into a single review environment, so the approver never has to
+          context-switch across systems to make a confident call.
+        </p>
+      </div>
+    </div>
+    <div class="cs-frame">
+      <img src="approvarls.png" alt="TreasuryFlow payment approvals screen showing pending queue, Acme Corp transaction overview, risk intelligence score of 98, internal flags and invoice preview with approve and reject actions" />
+    </div>
+    <ul class="cs-decisions">
+      <li>Approve and reject sit top-right, where the decision naturally lands after review.</li>
+      <li>The risk score is large and legible because it drives confidence.</li>
+      <li>Internal flags explain why a transaction is safe or questionable.</li>
+      <li>The invoice preview provides evidence, not just metadata.</li>
+    </ul>
+  </article>
+
+  <!-- 4. Forecast -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">04</span>
+      <div>
+        <h3>Cash Flow Forecast</h3>
+        <p>
+          A 90-day liquidity projection that is operational, not passive. When a deficit is projected,
+          a plain-language alert explains the cause — payroll and vendor cycles triggering a dip below
+          threshold — shows the projected delta, and offers a mitigation plan action. Receivables and
+          payables tables explain the drivers behind the curve.
+        </p>
+      </div>
+    </div>
+    <div class="cs-frame">
+      <img src="forecast.png" alt="TreasuryFlow cash flow forecast with 90-day liquidity projection chart, low balance alert with projected deficit, forecast accuracy, expected receivables and scheduled payables" />
+    </div>
+    <ul class="cs-decisions">
+      <li>The low-balance alert turns the chart into a decision, not a picture.</li>
+      <li>Forecast accuracy gives users confidence in the projection itself.</li>
+      <li>Receivables and payables explain what is driving the forecast.</li>
+      <li>"Create Scenario" hints at future depth — modeling different payment timings.</li>
+    </ul>
+  </article>
+
+  <!-- 5. Reports -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">05</span>
+      <div>
+        <h3>Reports Center</h3>
+        <p>
+          Reporting as part of the workflow, not a back-office export feature. Report cards — monthly
+          cash flow, vendor spend, compliance audit — give users a starting point; the selected preview
+          summarizes inflow, outflow, net position, and forecast accuracy before the details, with PDF
+          and Excel export one click away.
+        </p>
+      </div>
+    </div>
+    <div class="cs-frame">
+      <img src="report.png" alt="TreasuryFlow reports center with monthly cash flow, vendor spend analysis and compliance audit report cards, KPI preview and top cash movements" />
+    </div>
+    <ul class="cs-decisions">
+      <li>Report cards replace the intimidating blank reporting page.</li>
+      <li>KPI cards summarize the report before the user reads the details.</li>
+      <li>Export actions stay visible — finance teams share reports constantly.</li>
+      <li>Top cash movements explain what changed, not only the totals.</li>
+    </ul>
+  </article>
+
+  <!-- 6. Roles & Permissions -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">06</span>
+      <div>
+        <h3>User Roles &amp; Permissions</h3>
+        <p>
+          The governance layer. A role capability matrix shows what makers, checkers, approvers, and
+          admins can each do; governance rules enforce dual authorization for high-value transactions
+          and role separation so makers can never approve their own payments; and a role audit log keeps
+          every permission change traceable.
+        </p>
+      </div>
+    </div>
+    <div class="cs-frame">
+      <img src="settings.png" alt="TreasuryFlow user roles and permissions screen with active users, role capability matrix, governance rules for dual authorization and role separation, and role audit log" />
+    </div>
+    <ul class="cs-decisions">
+      <li>Governance rules live in a visible panel instead of buried settings.</li>
+      <li>The audit log creates accountability and traceability.</li>
+      <li>Role badges make responsibility clear at a glance.</li>
+      <li>The permission matrix makes complex controls easy to compare.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ======================= DESIGN SYSTEM ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Design System <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Restrained, structured, and learnable</h2>
+    </div>
+
+    <div class="cs-cards">
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Color</p>
+        <h3>Semantic, never decorative</h3>
+        <p>A dark navy sidebar frames the product; light bordered cards keep dense data organized. Green means confirmed or low-risk, red means critical, orange means pending — color always carries meaning.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Typography</p>
+        <h3>Numbers first</h3>
+        <p>Large type for financial values, smaller structured labels for metadata. Treasury users must distinguish primary numbers from supporting context instantly.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Layout</p>
+        <h3>One consistent frame</h3>
+        <p>Persistent left navigation, top-bar search, page title with actions, primary content, and secondary panels for alerts and audit data. Learn the dashboard, and the rest feels familiar.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Components</p>
+        <h3>A system, not screens</h3>
+        <p>KPI cards, data tables, status badges, alert panels, filter controls, report cards, permission checkboxes, and audit timeline items — reused everywhere so the product feels coherent.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= IMPACT ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Expected Impact <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Framed as product value, measured honestly</h2>
+  </div>
+
+  <div class="cs-prose" style="max-width:720px; margin-bottom:36px;">
+    <p>
+      As a portfolio concept, TreasuryFlow makes no shipped-metrics claims. Instead, the impact is framed
+      as expected product value — with the exact metrics I would track if it launched.
+    </p>
+  </div>
+
+  <div class="cs-split">
+    <div class="cs-panel">
+      <h3>Expected product value</h3>
+      <ul>
+        <li>Faster payment review — invoice, risk, and flags live in one screen.</li>
+        <li>Better liquidity awareness — forecast alerts tie to receivables and payables.</li>
+        <li>Lower operational risk — high-value actions bound to roles and audit logs.</li>
+        <li>Less context switching — every core workflow connected in one product.</li>
+        <li>Better executive visibility — report summaries and export options.</li>
+      </ul>
+    </div>
+    <div class="cs-panel cs-panel--dark">
+      <h3>Metrics I would track</h3>
+      <ul>
+        <li>Average time to approve a payment</li>
+        <li>Payments flagged before approval</li>
+        <li>Forecast accuracy over time</li>
+        <li>Manual spreadsheet exports reduced</li>
+        <li>Time spent reconciling payment status</li>
+        <li>Task success rate: find a high-risk payment and act on it correctly</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NEXT STEPS ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">What I'd Improve Next <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Honest next steps</h2>
+  </div>
+
+  <div class="cs-rows">
+    <div class="cs-row">
+      <span class="num mono">01</span>
+      <h3>Correct active sidebar states</h3>
+      <p>Each page should highlight its own section — Payments, Approvals, Forecast, Reports, Settings — instead of Dashboard staying active everywhere.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">02</span>
+      <h3>Full Transaction Details screen</h3>
+      <p>It exists in the prototype map; a full-size screen would showcase the audit trail, compliance checks, and supporting documents.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">03</span>
+      <h3>Complete the report chart states</h3>
+      <p>A visible trend line in the Reports Center preview would make the report feel fully finished.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">04</span>
+      <h3>Annotate key decisions in Figma</h3>
+      <p>Short annotations beside the risk score, mitigation action, governance rules, and dual payment workflows.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">05</span>
+      <h3>Test with finance users</h3>
+      <p>Task-based tests: find the highest-risk pending payment, approve with invoice evidence, identify the projected deficit date, export a report, verify the audit log.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= REFLECTION ======================= -->
+<section class="cs-section" style="padding-top:20px;">
+  <div class="cs-reflection">
+    <p class="section-label mono label-green" style="justify-content:center;">Reflection <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title" style="text-align:center; margin:16px 0 28px;">Beyond dashboard design</h2>
+    <div class="cs-prose">
+      <p>
+        TreasuryFlow is not a set of charts and tables — it is a decision-support system for high-stakes
+        financial operations. The hardest challenge was balancing information density with clarity:
+        finance users need a lot of detail, but the interface still has to guide attention.
+      </p>
+      <p>
+        The strongest part of the project is the connection between risk and workflow: the dashboard shows
+        risk at a high level, the forecast explains future liquidity risk, the approval screen delivers
+        transaction-level risk intelligence, and the permissions screen protects the whole flow through
+        governance.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= MORE CASE STUDIES ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">More Case Studies <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Two more projects on the way</h2>
+  </div>
+
+  <div class="cs-next-grid">
+    <a class="cs-next-card" href="../medtrack-case-study/index.html">
+      <span class="num mono">Case Study 02</span>
+      <h3>MedTrack</h3>
+      <p class="mono">A calmer medication and health management mobile app for everyday patients.</p>
+    </a>
+    <a class="cs-next-card" href="../localloop-case-study/index.html">
+      <span class="num mono">Case Study 03</span>
+      <h3>LocalLoop</h3>
+      <p class="mono">A trusted local services marketplace for booking verified professionals.</p>
+    </a>
+  </div>
+</section>
+
+<!-- ======================= CTA + FOOTER ======================= -->
+<section class="cs-cta">
+  <h2>Enjoyed this case study?</h2>
+  <p class="mono">I'm open to full-time UI/UX designer roles — let's talk about your product.</p>
+  <div class="cta-actions">
+    <a class="btn btn-light btn-lg" href="../../index.html#contact">Let's Connect</a>
+    <a class="btn btn-dark btn-lg" style="border:1px solid var(--border-dark);" href="../../index.html#projects">Back to Projects</a>
+  </div>
+</section>
+<footer class="cs-footer mono">Sharan © 2026 — TreasuryFlow · UX Case Study 01</footer>
+
+</body>
+</html>

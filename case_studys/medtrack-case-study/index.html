@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MedTrack — UX Case Study | Venkata Sai Sharan Mangapati</title>
+<meta name="description" content="MedTrack case study — designing a calmer medication and health management mobile app for everyday patients. UX/UI design by Venkata Sai Sharan Mangapati." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../css/style.css" />
+<link rel="stylesheet" href="../../css/case-study.css" />
+</head>
+<body>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header">
+  <a class="back-btn" href="../../index.html#projects" aria-label="Back to portfolio">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5m0 0l6-6m-6 6l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <div class="nav-pill">
+    <a class="brand" href="../../index.html">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="7" r="2.4" fill="currentColor"/>
+        <circle cx="7" cy="15" r="2.4" fill="currentColor"/>
+        <circle cx="17" cy="15" r="2.4" fill="currentColor"/>
+      </svg>
+      Sharan
+    </a>
+    <a class="btn btn-dark btn-sm" href="../../index.html#contact">Let's talk</a>
+  </div>
+
+  <div class="status-pill">
+    <span class="status-dot" aria-hidden="true"></span>
+    Open to Full-Time Opportunities
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="cs-hero">
+  <p class="cs-kicker mono">Case Study 02 — Mobile App · Healthcare</p>
+  <h1>MedTrack</h1>
+  <p class="cs-tagline">A calmer medication and health management app for everyday patients.</p>
+  <p class="cs-intro mono">
+    MedTrack is a mobile health app concept that helps patients manage medication routines, track
+    health updates, prepare for appointments, and keep their care information in one place — with a
+    calm visual language that feels supportive instead of overwhelming.
+  </p>
+</section>
+
+<div class="cs-meta">
+  <div class="cs-meta-item">
+    <p class="k mono">Role</p>
+    <p class="v">UX/UI &amp; Product Designer</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Platform</p>
+    <p class="v">iOS Mobile App</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Type</p>
+    <p class="v">Product Design Concept</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Tools</p>
+    <p class="v">Figma</p>
+  </div>
+</div>
+
+<div class="cs-hero-shot cs-hero-shot--phone" style="margin-left:auto; margin-right:auto;">
+  <div class="cs-frame">
+    <img src="08-home-dashboard.png" alt="MedTrack home dashboard greeting Sarah with next dose card for Lisinopril at 9:00 AM, Take Dose action, and today's appointment with Dr. Aris" />
+  </div>
+  <p class="cs-caption mono">The home dashboard — today's care tasks, front and center.</p>
+</div>
+
+<!-- ======================= SNAPSHOT ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Project Snapshot <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Daily care, without the anxiety</h2>
+  </div>
+
+  <div class="cs-snapshot">
+    <div class="cs-prose">
+      <p>
+        People know their health matters, but staying consistent with daily care is hard. Medications
+        get missed. Appointment instructions get forgotten. Lab results and notes feel scattered. Even
+        when someone wants to stay on top of their wellness, the tools often feel clinical, cold, or
+        complicated.
+      </p>
+      <p>
+        My goal was to design a health app that feels supportive instead of overwhelming — using a calm
+        visual language, clear medication actions, simple progress feedback, and patient-friendly health
+        records to help users feel in control of their care.
+      </p>
+      <p class="cs-chip-title mono">What I designed</p>
+      <div class="cs-chips">
+        <span>Splash &amp; Welcome</span>
+        <span>Sign In / Sign Up</span>
+        <span>Home Dashboard</span>
+        <span>Medication Schedule</span>
+        <span>Health Timeline</span>
+        <span>Appointment Detail</span>
+        <span>Profile &amp; Privacy</span>
+        <span>Prototype Flow</span>
+      </div>
+    </div>
+
+    <dl class="cs-facts">
+      <div class="cs-fact">
+        <dt class="k mono">Product</dt>
+        <dd class="v">MedTrack — medication &amp; health management</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Primary users</dt>
+        <dd class="v">Patients managing medications, follow-up appointments, and personal health updates</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Core workflow</dt>
+        <dd class="v">Sign in → review today's tasks → take medication → check schedule → review history → prepare for appointments → manage privacy</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Focus areas</dt>
+        <dd class="v">Medication adherence, appointment readiness, health records, trust &amp; privacy</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ======================= PROBLEM ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">The Problem <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Adherence is a behavior problem, not a reminder problem</h2>
+    </div>
+
+    <div class="cs-prose">
+      <p>
+        Many people intend to take medications on time, attend appointments, and follow care
+        instructions — but real life gets in the way. The problem becomes more serious when health
+        information is fragmented:
+      </p>
+    </div>
+
+    <ul class="cs-bullets">
+      <li>Medications live in one place</li>
+      <li>Appointment details live somewhere else</li>
+      <li>Lab results arrive through a separate portal</li>
+      <li>Follow-up instructions are buried in paperwork</li>
+      <li>Privacy settings and account controls are hard to find</li>
+      <li>Patients carry the responsibility, but not the tools</li>
+    </ul>
+
+    <blockquote class="cs-quote">
+      Patients need a simple, reassuring way to manage daily medications, understand health updates, and prepare for care moments without feeling overwhelmed.
+      <span class="mono">— The core problem MedTrack is designed around</span>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ======================= WHY IT MATTERS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Why It Matters <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Small tasks carry a lot of weight</h2>
+  </div>
+
+  <div class="cs-prose" style="max-width:720px; margin-bottom:36px;">
+    <p>
+      A task like "take medication" may look small in an interface, but for the user it can represent
+      blood pressure control, diabetes management, recovery, or long-term stability. MedTrack is
+      designed to answer the practical questions patients have throughout the day:
+    </p>
+  </div>
+
+  <ul class="cs-questions">
+    <li><span class="mono">Q1</span>What medication do I need to take next?</li>
+    <li><span class="mono">Q2</span>Did I already take my morning dose?</li>
+    <li><span class="mono">Q3</span>What appointments do I have today?</li>
+    <li><span class="mono">Q4</span>What should I prepare before my appointment?</li>
+    <li><span class="mono">Q5</span>Where can I see recent lab results?</li>
+    <li><span class="mono">Q6</span>Can I trust that my health data is secure?</li>
+  </ul>
+</section>
+
+<!-- ======================= DESIGN GOALS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Design Goals <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Five goals for the product experience</h2>
+  </div>
+
+  <div class="cs-rows">
+    <div class="cs-row">
+      <span class="num mono">01</span>
+      <h3>Make the next action obvious</h3>
+      <p>The home screen highlights the next dose and today's appointment, so the user's immediate health responsibilities are visible without searching.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">02</span>
+      <h3>Reduce anxiety through calm design</h3>
+      <p>Soft backgrounds, rounded cards, warm healthcare imagery, and a restrained teal system create a feeling of support rather than urgency or fear.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">03</span>
+      <h3>Represent medication states clearly</h3>
+      <p>Taken, missed, upcoming, refill, and dismiss states help users understand what happened and what needs attention right now.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">04</span>
+      <h3>Keep health history readable</h3>
+      <p>Lab results, doctor notes, vaccinations, and health summaries are organized chronologically so users understand their history without digging.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">05</span>
+      <h3>Build trust from the first screen</h3>
+      <p>Because the app handles health data, secure-data and HIPAA-related trust cues appear from splash through sign-up to communicate seriousness and safety.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TARGET USERS ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Target Users <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Designed around real patient moments</h2>
+    </div>
+
+    <div class="cs-cards">
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Primary</p>
+        <h3>Managing daily medication</h3>
+        <p>Wants to stay consistent but may forget doses or feel unsure whether they already took something. Needs quick reminders, clear status, and simple actions.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Secondary</p>
+        <h3>Preparing for appointments</h3>
+        <p>Needs help remembering appointment time, location, preparation checklist, and reason for visit — plus what to bring for the doctor.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Tertiary</p>
+        <h3>Tracking health history</h3>
+        <p>Wants a record of lab results, provider notes, vaccinations, and monthly updates in a timeline that feels understandable, not technical.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Throughout</p>
+        <h3>Privacy-conscious user</h3>
+        <p>Wants reassurance that personal health data is protected — visible privacy settings, secure access, and simple account controls.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= KEY INSIGHTS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Key UX Insights <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">What shaped the design direction</h2>
+  </div>
+
+  <div class="cs-cards">
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 01</p>
+      <h3>Focus on today, not everything</h3>
+      <p>Patients don't need the entire health record every time they open the app — they need to know what to do next. The home screen prioritizes next dose, today's appointment, and simple progress.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 02</p>
+      <h3>Missed doses need a recovery action</h3>
+      <p>A missed dose shouldn't just be marked in red. The schedule includes a "Take Now" action, turning a negative state into a supportive next step.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 03</p>
+      <h3>Health history should feel like a story</h3>
+      <p>Lab results, doctor notes, and vaccinations are organized as a timeline — chronological and understandable instead of fragmented.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 04</p>
+      <h3>Appointment readiness is part of care</h3>
+      <p>Appointments are not just calendar events. Patients need preparation steps, location, reason for visit, and notes — a full readiness workflow.</p>
+    </div>
+    <div class="cs-card cs-card--wide">
+      <p class="cs-card-tag mono">Insight 05</p>
+      <h3>Privacy has to be visible</h3>
+      <p>For health products, trust cannot be hidden in a settings page. MedTrack introduces privacy language during onboarding and carries it through the profile with a top-level Health Data &amp; Privacy control.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= INFORMATION ARCHITECTURE ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">Information Architecture <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Four patient jobs, four tabs</h2>
+  </div>
+
+  <ul class="cs-ia" style="grid-template-columns:repeat(4, 1fr);">
+    <li><span class="num mono">01</span><h4>Home</h4><p>See today's most important health tasks</p></li>
+    <li><span class="num mono">02</span><h4>Meds</h4><p>Review daily schedule and adherence status</p></li>
+    <li><span class="num mono">03</span><h4>Timeline</h4><p>View health history, labs, and provider notes</p></li>
+    <li><span class="num mono">04</span><h4>Profile</h4><p>Manage account, privacy, notifications, support</p></li>
+  </ul>
+
+  <div class="cs-prose" style="margin-top:26px; max-width:720px;">
+    <p>
+      Supporting screens — splash, welcome, sign in, sign up, and appointment detail — complete the
+      journey around this simple bottom navigation.
+    </p>
+  </div>
+</section>
+
+<!-- ======================= PROTOTYPE FLOW ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Prototype Flow <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">A complete patient journey</h2>
+    </div>
+
+    <div class="cs-prose">
+      <p>
+        Splash leads to welcome; welcome supports both new account creation and returning sign in; both
+        paths land on the home dashboard, which connects to the medication schedule, health timeline,
+        appointment detail, and profile — all linked through persistent bottom navigation.
+      </p>
+    </div>
+
+    <div style="margin-top:36px;">
+      <div class="cs-frame">
+        <img src="01-prototype-flow-map.png" alt="Figma prototype flow map connecting splash, welcome, sign in, sign up, home, medications, health timeline, appointment and profile screens" />
+      </div>
+      <p class="cs-caption mono">The Figma prototype map — the app as one connected flow, not static screens.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ONBOARDING OVERVIEW ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Onboarding &amp; Trust <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">A first impression that feels safe</h2>
+  </div>
+
+  <div class="cs-prose" style="max-width:720px; margin-bottom:36px;">
+    <p>
+      The entry experience — splash, welcome, sign in, and sign up — communicates three things: what
+      the product is, why it matters, and why the user can trust it. Soft medical imagery, teal brand
+      color, generous spacing, and plain language introduce MedTrack as a supportive health companion,
+      not a complex medical portal.
+    </p>
+  </div>
+
+  <div class="cs-frame">
+    <img src="02-onboarding-auth-overview.png" alt="MedTrack onboarding overview showing splash screen, welcome screen, sign in and sign up side by side" />
+  </div>
+  <p class="cs-caption mono">The complete entry experience: splash, welcome, sign in, and sign up.</p>
+</section>
+
+<!-- ======================= FINAL DESIGN ======================= -->
+<section class="cs-section" style="padding-top:20px;">
+  <div class="section-head">
+    <p class="section-label mono label-green">Final Design <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Nine screens, one calm journey</h2>
+  </div>
+
+  <!-- 1. Splash -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">01</span>
+      <h3>Splash Screen</h3>
+      <p>
+        MedTrack opens with a pill icon, a short value statement — "Empowering your health journey with
+        quiet confidence and secure care" — and a secure/HIPAA trust badge. Reliable without feeling
+        cold; the first moment stays simple and uncluttered.
+      </p>
+      <ul class="cs-decisions">
+        <li>Large centered logo creates immediate brand recognition.</li>
+        <li>Soft background supports a calm healthcare mood.</li>
+        <li>The trust badge introduces privacy and security early.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="04-splash-screen.png" alt="MedTrack splash screen with pill logo, value statement and secure HIPAA compliant badge" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 2. Welcome -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">02</span>
+      <h3>Welcome Screen</h3>
+      <p>
+        The emotional promise: "Your health, in harmony." A photo of a real care interaction humanizes
+        the product, while two clear paths — Get Started and "I already have an account" — separate new
+        and returning users without confusion.
+      </p>
+      <ul class="cs-decisions">
+        <li>Healthcare imagery creates warmth and trust.</li>
+        <li>The headline mixes bold black text with teal emphasis.</li>
+        <li>Clinical-grade and secure-data cues reinforce trust near the bottom.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="05-welcome-screen.png" alt="MedTrack welcome screen with care photo, 'Your health, in harmony' headline, Get Started and returning-user actions" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 3. Sign In -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">03</span>
+      <h3>Sign In</h3>
+      <p>
+        Returning users may be opening the app for a time-sensitive task — checking a dose or an
+        appointment. The flow stays light: email, password with visibility toggle, forgot-password link,
+        and privacy reassurance below the form.
+      </p>
+      <ul class="cs-decisions">
+        <li>The form sits in a card for focus; imagery doesn't compete with it.</li>
+        <li>The sign in button is large and easy to tap.</li>
+        <li>Privacy language reassures users before they enter health data.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="06-sign-in.png" alt="MedTrack sign in screen with welcome back message, email and password fields and secure data privacy note" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 4. Sign Up -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">04</span>
+      <h3>Sign Up</h3>
+      <p>
+        Account creation for a health app has to feel secure and clear. Alongside name, email, and
+        password, the screen makes consent visible with a Terms &amp; Privacy checkbox and places
+        clinical-grade, HIPAA, and AES-256 trust cues right where the user commits.
+      </p>
+      <ul class="cs-decisions">
+        <li>Field icons aid quick recognition.</li>
+        <li>The consent checkbox keeps agreement explicit.</li>
+        <li>Security cues sit near the action area, where trust matters most.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="07-sign-up.png" alt="MedTrack sign up screen with full name, email, password fields, terms checkbox, create account button and security trust cues" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 5. Home Dashboard -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">05</span>
+      <h3>Home Dashboard</h3>
+      <p>
+        The center of the daily experience, designed around one question: "What do I need to do for my
+        health today?" A personal greeting and gentle progress note — "You're doing great. 3 of 5 goals
+        completed today." — sit above the next dose card and today's appointment.
+      </p>
+      <ul class="cs-decisions">
+        <li>The next dose is the primary card with a strong Take Dose action.</li>
+        <li>The progress message encourages without pressure.</li>
+        <li>The appointment card keeps healthcare logistics visible.</li>
+        <li>Bottom navigation gives quick access to Home, Meds, Timeline, and Profile.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="08-home-dashboard.png" alt="MedTrack home dashboard with greeting, next dose card for Lisinopril with Take Dose button and appointment card for Dr. Aris" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 6. Medication Schedule -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">06</span>
+      <h3>Medication Schedule</h3>
+      <p>
+        The full medication day: a date selector, a 75% adherence badge, and clear visual states —
+        green check for taken, red for missed, gray for upcoming — plus refill reminders. The most
+        important decision here is the "Take Now" button inside the missed card: a recovery action, not
+        just a red flag.
+      </p>
+      <ul class="cs-decisions">
+        <li>The adherence badge summarizes the day at a glance.</li>
+        <li>Status labels sit alongside color, never color alone.</li>
+        <li>Missed medication gets a supportive next step, not a judgment.</li>
+        <li>Refill reminders support longer-term continuity.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="09-medications-schedule.png" alt="MedTrack medication schedule with date selector, 75% taken badge, taken Lisinopril, missed Metformin with Take Now button and upcoming Multivitamin" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 7. Health Timeline -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">07</span>
+      <h3>Health Timeline</h3>
+      <p>
+        Health history as a story: blood work summarized as "Normal Range" with a View PDF action,
+        readable doctor visit notes, vaccination records, and a Monthly Health Pulse summary — all in
+        chronological order instead of a clinical file archive.
+      </p>
+      <ul class="cs-decisions">
+        <li>Month labels create chronological orientation.</li>
+        <li>Icons distinguish lab results, doctor visits, and vaccinations.</li>
+        <li>The PDF action supports users who need full documentation.</li>
+        <li>Monthly Health Pulse adds a supportive summary layer.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="10-health-timeline.png" alt="MedTrack health timeline with blood work lab result in normal range, View PDF action and doctor visit note from Dr. Lee" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 8. Appointment Detail (core app overview) -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">08</span>
+      <div>
+        <h3>Appointment Detail — and the core app together</h3>
+        <p>
+          Appointments are not just calendar events. The appointment detail screen (fourth column below)
+          turns a reminder into a readiness tool: doctor card, preparation checklist — fasting, insurance
+          and photo ID, current medications — location preview, reason for visit, patient notes, and
+          confirm or reschedule actions. Seen side by side, the five core screens show how one visual
+          system carries the whole product.
+        </p>
+      </div>
+    </div>
+    <div class="cs-frame">
+      <img src="03-core-app-overview.png" alt="MedTrack core app overview showing home dashboard, medication schedule, health timeline, appointment detail with preparation checklist and map, and profile settings" />
+    </div>
+    <ul class="cs-decisions">
+      <li>The checklist turns preparation into simple, checkable actions.</li>
+      <li>The location preview supports arrival confidence.</li>
+      <li>Patient notes help users advocate for themselves during care.</li>
+      <li>Confirm attendance and reschedule keep control with the patient.</li>
+    </ul>
+  </article>
+
+  <!-- 9. Profile & Settings -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">09</span>
+      <h3>Profile &amp; Settings</h3>
+      <p>
+        Intentionally simple: identity up top, then clean grouped cards for Personal Information, Health
+        Data &amp; Privacy, Notifications, and Support. Where many health apps bury privacy, MedTrack
+        makes it a visible, top-level item.
+      </p>
+      <ul class="cs-decisions">
+        <li>Privacy appears as a primary option, not hidden under account settings.</li>
+        <li>Logout uses a clear red treatment — a session-ending action.</li>
+        <li>Bottom navigation confirms where the user is.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="11-profile-settings.png" alt="MedTrack profile screen with photo, name, personal information, health data and privacy, notifications, support and logout options" />
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ======================= DESIGN SYSTEM ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Design System <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Trustworthy, calm, and modern</h2>
+    </div>
+
+    <div class="cs-cards">
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Color</p>
+        <h3>A restrained teal system</h3>
+        <p>Deep teal for brand, primary buttons, and positive actions; soft mint for calm surfaces; red reserved for missed medication and logout; warm off-whites to soften clinical harshness.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Typography</p>
+        <h3>Readable at a glance</h3>
+        <p>Large, legible type for medication names, screen titles, and primary actions — because users often open the app quickly for a time-sensitive task.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Cards &amp; Navigation</p>
+        <h3>One task per card, four tabs total</h3>
+        <p>Cards separate next dose, appointments, medications, lab results, notes, and settings — reducing cognitive load. Home, Meds, Timeline, and Profile cover the full app.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Trust Cues</p>
+        <h3>Security as interface language</h3>
+        <p>Secure &amp; HIPAA badges, clinical-grade and AES-256 language, and a visible Health Data &amp; Privacy setting — interface trust signals woven through the concept.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ACCESSIBILITY ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Accessibility <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Designed for distracted, real-life use</h2>
+  </div>
+
+  <div class="cs-prose" style="max-width:720px; margin-bottom:30px;">
+    <p>
+      Healthcare users include older adults, people with chronic conditions, and people using the app
+      while distracted. That shaped several baseline decisions:
+    </p>
+  </div>
+
+  <ul class="cs-bullets">
+    <li>Large tappable buttons for medication actions</li>
+    <li>Clear status labels alongside color, never color alone</li>
+    <li>High-contrast primary actions</li>
+    <li>Simple four-item bottom navigation</li>
+    <li>Short, plain-language copy</li>
+    <li>Visual hierarchy that prioritizes the next action</li>
+  </ul>
+</section>
+
+<!-- ======================= IMPACT ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">Expected Impact <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Framed as product value, measured honestly</h2>
+  </div>
+
+  <div class="cs-split">
+    <div class="cs-panel">
+      <h3>Expected product value</h3>
+      <ul>
+        <li>Help patients identify their next medication quickly.</li>
+        <li>Reduce missed doses by making daily schedules visible.</li>
+        <li>Turn missed medication into a recoverable next step.</li>
+        <li>Improve appointment readiness through checklists and notes.</li>
+        <li>Make health history understandable through a timeline.</li>
+        <li>Increase trust through visible privacy and security cues.</li>
+      </ul>
+    </div>
+    <div class="cs-panel cs-panel--dark">
+      <h3>Metrics I would track</h3>
+      <ul>
+        <li>Medication task completion rate</li>
+        <li>Missed doses over time</li>
+        <li>Use of "Take Now" after a missed dose</li>
+        <li>Appointment checklist completion and confirmation rates</li>
+        <li>Timeline engagement rate</li>
+        <li>User confidence score after reviewing daily tasks</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NEXT STEPS ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">What I'd Improve Next <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Honest next steps</h2>
+  </div>
+
+  <div class="cs-rows">
+    <div class="cs-row">
+      <span class="num mono">01</span>
+      <h3>Full appointment detail screenshot</h3>
+      <p>The screen lives in the overview board; a standalone full-size shot would showcase the workflow better.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">02</span>
+      <h3>Medication detail screen</h3>
+      <p>Dosage instructions, side effects, prescribing doctor, refill status, and schedule editing.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">03</span>
+      <h3>Empty and error states</h3>
+      <p>Careful states for missing data, offline access, failed PDF loading, and expired appointments.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">04</span>
+      <h3>Reminder settings</h3>
+      <p>Reminder frequency, notification preferences, snooze settings, and caregiver alerts.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">05</span>
+      <h3>Test the emotional tone</h3>
+      <p>Encouraging without being patronizing — especially the wording around missed medication.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">06</span>
+      <h3>Explain privacy in plain language</h3>
+      <p>What data is stored, who can access it, and how users manage consent.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= REFLECTION ======================= -->
+<section class="cs-section" style="padding-top:20px;">
+  <div class="cs-reflection">
+    <p class="section-label mono label-green" style="justify-content:center;">Reflection <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title" style="text-align:center; margin:16px 0 28px;">Clarity balanced with emotion</h2>
+    <div class="cs-prose">
+      <p>
+        MedTrack is not trying to be a full medical record system. It focuses on the daily care moments
+        patients actually experience: taking medication, checking appointments, reviewing updates, and
+        managing privacy. The hardest challenge was making healthcare information actionable without
+        making the interface stressful.
+      </p>
+      <p>
+        The strongest part of the project is the connection between daily action and long-term context:
+        home supports today's tasks, meds supports adherence, the timeline supports health memory, the
+        appointment screen supports preparation, and the profile supports trust and control.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= MORE CASE STUDIES ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">More Case Studies <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Keep exploring</h2>
+  </div>
+
+  <div class="cs-next-grid">
+    <a class="cs-next-card" href="../treasuryflow_case_study/index.html">
+      <span class="num mono">Case Study 01</span>
+      <h3>TreasuryFlow</h3>
+      <p class="mono">An enterprise treasury command center for cash visibility, approvals, and liquidity risk.</p>
+    </a>
+    <a class="cs-next-card" href="../localloop-case-study/index.html">
+      <span class="num mono">Case Study 03</span>
+      <h3>LocalLoop</h3>
+      <p class="mono">A trusted local services marketplace for booking verified professionals.</p>
+    </a>
+  </div>
+</section>
+
+<!-- ======================= CTA + FOOTER ======================= -->
+<section class="cs-cta">
+  <h2>Enjoyed this case study?</h2>
+  <p class="mono">I'm open to full-time UI/UX designer roles — let's talk about your product.</p>
+  <div class="cta-actions">
+    <a class="btn btn-light btn-lg" href="../../index.html#contact">Let's Connect</a>
+    <a class="btn btn-dark btn-lg" style="border:1px solid var(--border-dark);" href="../../index.html#projects">Back to Projects</a>
+  </div>
+</section>
+<footer class="cs-footer mono">Sharan © 2026 — MedTrack · UX Case Study 02</footer>
+
+</body>
+</html>

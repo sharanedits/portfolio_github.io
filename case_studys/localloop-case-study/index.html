@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LocalLoop — UX Case Study | Venkata Sai Sharan Mangapati</title>
+<meta name="description" content="LocalLoop case study — designing a trusted mobile marketplace for finding and booking verified local service professionals. UX/UI design by Venkata Sai Sharan Mangapati." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../css/style.css" />
+<link rel="stylesheet" href="../../css/case-study.css" />
+</head>
+<body>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header">
+  <a class="back-btn" href="../../index.html#projects" aria-label="Back to portfolio">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5m0 0l6-6m-6 6l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <div class="nav-pill">
+    <a class="brand" href="../../index.html">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="7" r="2.4" fill="currentColor"/>
+        <circle cx="7" cy="15" r="2.4" fill="currentColor"/>
+        <circle cx="17" cy="15" r="2.4" fill="currentColor"/>
+      </svg>
+      Sharan
+    </a>
+    <a class="btn btn-dark btn-sm" href="../../index.html#contact">Let's talk</a>
+  </div>
+
+  <div class="status-pill">
+    <span class="status-dot" aria-hidden="true"></span>
+    Open to Full-Time Opportunities
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="cs-hero">
+  <p class="cs-kicker mono">Case Study 03 — Mobile App · Marketplace</p>
+  <h1>LocalLoop</h1>
+  <p class="cs-tagline">A trusted local services marketplace for booking verified professionals.</p>
+  <p class="cs-intro mono">
+    LocalLoop helps people find, compare, book, and communicate with local service providers — home
+    cleaning, repairs, gardening, beauty, and wellness. Booking a local professional should feel as easy
+    as ordering a ride, but with stronger trust cues, because the service often happens inside someone's
+    home.
+  </p>
+</section>
+
+<div class="cs-meta">
+  <div class="cs-meta-item">
+    <p class="k mono">Role</p>
+    <p class="v">UX/UI &amp; Product Designer</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Platform</p>
+    <p class="v">iOS Mobile App</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Type</p>
+    <p class="v">Product Design Concept</p>
+  </div>
+  <div class="cs-meta-item">
+    <p class="k mono">Tools</p>
+    <p class="v">Figma</p>
+  </div>
+</div>
+
+<div class="cs-hero-shot cs-hero-shot--phone" style="margin-left:auto; margin-right:auto;">
+  <div class="cs-frame">
+    <img src="08-home-discovery.png" alt="LocalLoop home discovery screen greeting Alex with search bar, category chips, recommended verified providers with prices and ratings" />
+  </div>
+  <p class="cs-caption mono">Home discovery — search, categories, and verified providers in one place.</p>
+</div>
+
+<!-- ======================= SNAPSHOT ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Project Snapshot <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">The complete customer-side journey</h2>
+  </div>
+
+  <div class="cs-snapshot">
+    <div class="cs-prose">
+      <p>
+        This case study covers the customer-side experience of LocalLoop end to end: onboarding and
+        location access, provider discovery, comparison, booking, messaging, service tracking, and
+        post-service reviews.
+      </p>
+      <p>
+        The emphasis throughout is on trust, location relevance, transparent pricing, and a booking
+        experience broken into clear, reversible steps — efficient, but never careless.
+      </p>
+      <p class="cs-chip-title mono">What I designed</p>
+      <div class="cs-chips">
+        <span>Onboarding &amp; Auth</span>
+        <span>Location Permission</span>
+        <span>Home Discovery</span>
+        <span>Category Browsing</span>
+        <span>Search &amp; Comparison</span>
+        <span>Provider Profile</span>
+        <span>Booking Flow</span>
+        <span>Messaging</span>
+        <span>Service Tracking</span>
+        <span>Ratings &amp; Reviews</span>
+        <span>Settings</span>
+        <span>Prototype Flow</span>
+      </div>
+    </div>
+
+    <dl class="cs-facts">
+      <div class="cs-fact">
+        <dt class="k mono">Product</dt>
+        <dd class="v">LocalLoop — local services marketplace</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Primary users</dt>
+        <dd class="v">Homeowners, renters, and busy professionals looking for trusted local services</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Core workflow</dt>
+        <dd class="v">Onboard → allow location → discover providers → compare → select package → schedule → confirm address → review payment → book → message → track → review</dd>
+      </div>
+      <div class="cs-fact">
+        <dt class="k mono">Focus areas</dt>
+        <dd class="v">Trust systems, marketplace discovery, booking flows, provider communication</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ======================= PROBLEM ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">The Problem <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Booking local help feels unnecessarily risky</h2>
+    </div>
+
+    <div class="cs-prose">
+      <p>
+        People often need help with everyday tasks like cleaning, repairs, or landscaping — but the
+        process involves searching across websites, comparing reviews in multiple places, texting
+        providers manually, waiting for quotes, and still wondering whether the person arriving is
+        reliable. It becomes emotional when the service happens at home: users aren't only buying a
+        task, they are inviting someone into a personal space.
+      </p>
+    </div>
+
+    <ul class="cs-bullets">
+      <li>Users want to know which providers are trustworthy</li>
+      <li>Users need clear pricing before they commit</li>
+      <li>Users want availability without long back-and-forth messages</li>
+      <li>Users need a simple way to communicate details after booking</li>
+      <li>Users want reassurance that the booking is confirmed and protected</li>
+      <li>Users need an easy way to review the service afterward</li>
+    </ul>
+
+    <blockquote class="cs-quote">
+      How might we help people book trusted local services quickly while reducing uncertainty before, during, and after the appointment?
+      <span class="mono">— The central design challenge</span>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ======================= WHY IT MATTERS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Why It Matters <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Users are choosing a person, not a product</h2>
+  </div>
+
+  <div class="cs-prose" style="max-width:720px; margin-bottom:36px;">
+    <p>
+      Local service booking is different from most marketplaces: the user is choosing someone who will
+      enter their space and affect the comfort, safety, and cleanliness of their home. So the app has to
+      answer more than "What can I book?":
+    </p>
+  </div>
+
+  <ul class="cs-questions">
+    <li><span class="mono">Q1</span>Is this provider verified and background checked?</li>
+    <li><span class="mono">Q2</span>Has this provider been reviewed by real customers?</li>
+    <li><span class="mono">Q3</span>How much will this cost, exactly?</li>
+    <li><span class="mono">Q4</span>When are they available — and what's included?</li>
+    <li><span class="mono">Q5</span>Can I message them before they arrive?</li>
+    <li><span class="mono">Q6</span>Can I track the booking after payment?</li>
+  </ul>
+</section>
+
+<!-- ======================= DESIGN GOALS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Design Goals <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Five goals for the experience</h2>
+  </div>
+
+  <div class="cs-rows">
+    <div class="cs-row">
+      <span class="num mono">01</span>
+      <h3>Make trust visible early</h3>
+      <p>Verification badges, ratings, background-checked labels, provider photos, and the LocalLoop Promise appear throughout the journey — long before checkout.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">02</span>
+      <h3>Make local discovery fast</h3>
+      <p>Search, category chips, recommendations, and verified providers nearby give users multiple ways to start — never a blank search box.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">03</span>
+      <h3>Support comparison before booking</h3>
+      <p>Provider cards carry ratings, distance, price, availability, verification, and compare controls so decisions happen with confidence.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">04</span>
+      <h3>Break booking into clear steps</h3>
+      <p>Package selection, date and time, address, payment, and review each get their own step — no single overwhelming form.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">05</span>
+      <h3>Continue support after confirmation</h3>
+      <p>Booking confirmation, a service timeline, provider messaging, and post-service reviews support the complete customer journey.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TARGET USERS ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Target Users <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Four mindsets, one journey</h2>
+    </div>
+
+    <div class="cs-cards">
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Primary</p>
+        <h3>Busy customer booking home services</h3>
+        <p>Wants to book quickly without calling multiple providers. Cares about speed, availability, clear pricing, and provider reliability.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Secondary</p>
+        <h3>Trust-conscious homeowner or renter</h3>
+        <p>Cautious about who enters their home. Needs verification badges, reviews, provider profiles, safety promises, and direct communication.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Tertiary</p>
+        <h3>Returning customer managing bookings</h3>
+        <p>Needs messages, booking details, the service timeline, payment controls, and a simple way to rate completed services.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Throughout</p>
+        <h3>Price-conscious comparer</h3>
+        <p>Wants transparent pricing, service inclusions, package tiers, and a final cost breakdown before confirming anything.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= KEY INSIGHTS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Key UX Insights <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">What shaped the design direction</h2>
+  </div>
+
+  <div class="cs-cards">
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 01</p>
+      <h3>Trust can't hide inside a profile page</h3>
+      <p>Users need reassurance before they even tap a provider. Verification, background checks, ratings, and availability appear directly on discovery and search cards.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 02</p>
+      <h3>Users need more than search</h3>
+      <p>Someone may know they need "cleaning" but not whether that means basic, deep, or move-in cleaning. Categories, trending services, and recommendations carry them the rest of the way.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 03</p>
+      <h3>Booking should feel reversible until the end</h3>
+      <p>Package, time, address, payment, and review are separate steps users can revisit — the final review screen acts as a confidence checkpoint.</p>
+    </div>
+    <div class="cs-card">
+      <p class="cs-card-tag mono">Insight 04</p>
+      <h3>The relationship starts before the appointment</h3>
+      <p>Gate codes, parking notes, pet details, specific rooms, allergies — the address and chat screens capture the small instructions that make or break home services.</p>
+    </div>
+    <div class="cs-card cs-card--wide">
+      <p class="cs-card-tag mono">Insight 05</p>
+      <h3>Post-booking clarity reduces anxiety</h3>
+      <p>A confirmation alone is not enough. The booking detail screen shows a timeline — booked, confirmed, provider en route, completed — plus provider info, location, and status, so users always know what has happened and what comes next.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= INFORMATION ARCHITECTURE ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">Information Architecture <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Built around the full service lifecycle</h2>
+  </div>
+
+  <ul class="cs-ia" style="grid-template-columns:repeat(4, 1fr);">
+    <li><span class="num mono">01</span><h4>Home / Discovery</h4><p>Search, browse categories, view recommendations</p></li>
+    <li><span class="num mono">02</span><h4>Search Results</h4><p>Compare providers by price, rating, distance, trust</p></li>
+    <li><span class="num mono">03</span><h4>Provider Profile</h4><p>Packages, availability, reviews, credibility</p></li>
+    <li><span class="num mono">04</span><h4>Booking Flow</h4><p>Package → time → address → payment → review</p></li>
+    <li><span class="num mono">05</span><h4>Bookings</h4><p>Track confirmed services, timeline, and status</p></li>
+    <li><span class="num mono">06</span><h4>Messages</h4><p>Communicate before and after appointments</p></li>
+    <li><span class="num mono">07</span><h4>Reviews</h4><p>Rate completed services, give feedback</p></li>
+    <li><span class="num mono">08</span><h4>Settings</h4><p>Account, location, payment, privacy, security</p></li>
+  </ul>
+</section>
+
+<!-- ======================= PROTOTYPE FLOW ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Prototype Flow <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">A connected system, not static screens</h2>
+    </div>
+
+    <div class="cs-prose">
+      <p>
+        Splash leads to welcome; authentication leads to location permission and into discovery.
+        Discovery branches into categories, search, filters, and provider profiles; profiles lead into
+        package selection and the booking steps; confirmation connects to booking detail and messages;
+        completed services close the loop with reviews.
+      </p>
+    </div>
+
+    <div style="margin-top:36px;">
+      <div class="cs-frame">
+        <img src="01-prototype-flow-map.png" alt="Figma prototype flow map connecting onboarding, discovery, search, provider profile, booking steps, messaging, settings and review screens" />
+      </div>
+      <p class="cs-caption mono">The Figma prototype map across the full customer journey.</p>
+    </div>
+
+    <div style="margin-top:46px;">
+      <div class="cs-frame">
+        <img src="02-screen-overview-map.png" alt="Bird's-eye overview of the complete LocalLoop screen set from onboarding through discovery, booking, messages, settings and reviews" />
+      </div>
+      <p class="cs-caption mono">The complete screen set at a glance — onboarding to reviews.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FINAL DESIGN ======================= -->
+<section class="cs-section" style="padding-top:60px;">
+  <div class="section-head">
+    <p class="section-label mono label-green">Final Design <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Nineteen screens, four stages of trust</h2>
+  </div>
+
+  <!-- ============ STAGE 1: ONBOARDING ============ -->
+  <div class="cs-stage" style="margin-top:20px;">
+    <p class="k mono">Stage 01 — Onboarding &amp; Trust</p>
+    <h3>Earning confidence before the first search</h3>
+  </div>
+
+  <!-- 1. Splash -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">01</span>
+      <h3>Splash Screen</h3>
+      <p>
+        A simple logo mark, the product name, and one line: "Trusted local services, booked in minutes."
+        The screen stays minimal — it establishes the brand and a tone of confidence, with a Secure
+        Platform cue reinforcing trust without making the experience feel heavy.
+      </p>
+      <ul class="cs-decisions">
+        <li>A clean blue identity with a soft, modern mobile feel.</li>
+        <li>No feature explanations — just brand and promise.</li>
+        <li>Security cue present from the very first moment.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="03-splash-screen.png" alt="LocalLoop splash screen with logo and tagline 'Trusted local services, booked in minutes'" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 2. Welcome -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">02</span>
+      <h3>Welcome Screen</h3>
+      <p>
+        The value proposition lands before any account is requested: "Find trusted local services near
+        you." A large professional photo makes the service human, with two trust overlays — Verified
+        Professionals and a 4.9/5 service rating — placed before the CTA to reduce hesitation.
+      </p>
+      <ul class="cs-decisions">
+        <li>Trust badges appear before the primary action.</li>
+        <li>"Get Started" leads; "Sign In" stays visible but secondary.</li>
+        <li>The bottom-sheet layout keeps the hero image in view.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="04-welcome-screen.png" alt="LocalLoop welcome screen with professional photo, verified professionals badge, 4.9/5 rating and Get Started button" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 3+4. Sign Up / Sign In pair -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">03–04</span>
+      <div>
+        <h3>Sign Up &amp; Sign In</h3>
+        <p>
+          Account creation supports Google and Apple first for speed, with a standard email flow behind
+          it — including a phone number, because providers may need to reach the customer about access
+          or timing. Sign in accepts email or phone, offers password recovery and visibility control,
+          and keeps social login one tap away.
+        </p>
+      </div>
+    </div>
+    <div class="cs-pair">
+      <div>
+        <div class="cs-frame">
+          <img src="05-sign-up.png" alt="LocalLoop sign up screen with Google and Apple options, name, email, phone and password fields, and consent checkbox" />
+        </div>
+        <p class="cs-caption mono">Sign up — social options first, consent visible before the CTA.</p>
+      </div>
+      <div>
+        <div class="cs-frame">
+          <img src="06-sign-in.png" alt="LocalLoop sign in screen with email or phone field, password with visibility toggle, forgot password link and social login" />
+        </div>
+        <p class="cs-caption mono">Sign in — flexible email-or-phone access for returning users.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- 5. Location Permission -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">05</span>
+      <h3>Location Permission</h3>
+      <p>
+        Location drives everything in LocalLoop — availability, distance, pricing, scheduling — but the
+        request has to feel respectful. The screen explains the benefit ("show you the best providers in
+        your area") and offers two paths: Allow Location, or Enter Manually for users who prefer control.
+      </p>
+      <ul class="cs-decisions">
+        <li>Manual entry gives control back to the user.</li>
+        <li>A privacy reassurance badge accompanies the request.</li>
+        <li>The copy avoids pressure language entirely.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="07-location-permission.png" alt="LocalLoop location permission screen explaining why location is needed with Allow Location and Enter Manually options" />
+      </div>
+    </div>
+  </article>
+
+  <!-- ============ STAGE 2: DISCOVERY ============ -->
+  <div class="cs-stage">
+    <p class="k mono">Stage 02 — Discovery &amp; Comparison</p>
+    <h3>Finding the right provider with confidence</h3>
+  </div>
+
+  <!-- 6. Home Discovery -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">06</span>
+      <h3>Home Discovery</h3>
+      <p>
+        Built around one question: "What do you need help with today?" A personal greeting, a large
+        search bar, category chips, recommended service cards, and verified providers nearby — the user
+        never faces a blank search box. The first card shows the full marketplace pattern: provider
+        name, service type, starting price, rating, verification badge, and availability.
+      </p>
+      <ul class="cs-decisions">
+        <li>Four ways to start: search, categories, recommendations, verified list.</li>
+        <li>Price and availability cues appear before any profile visit.</li>
+        <li>Cards balance emotional (photos, names) and practical (price, rating) signals.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="08-home-discovery.png" alt="LocalLoop home discovery with greeting, search bar, category chips and recommended verified provider cards with pricing" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 7. Category Browse -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">07</span>
+      <h3>Category Browsing</h3>
+      <p>
+        For users exploring rather than searching: a trending "Deep Home Cleaning" feature card anchors
+        the page, and a large-card category grid — Home Repair, Cleaning, Gardening, Plumbing — with
+        icons and provider counts lets users recognize their task quickly, even scanning one-handed.
+      </p>
+      <ul class="cs-decisions">
+        <li>The featured card gives the page a strong content anchor.</li>
+        <li>Large task-oriented cards support fast recognition.</li>
+        <li>Provider counts set expectations before tapping in.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="09-category-browse.png" alt="LocalLoop category browse screen with trending deep home cleaning card and category grid with icons and provider counts" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 8. Search Results -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">08</span>
+      <h3>Search Results</h3>
+      <p>
+        Where comparison happens. Each provider card carries price per hour, rating and review count,
+        distance, next available time, verification and background-checked badges, a compare checkbox,
+        and a Book Now CTA — enough to narrow the decision without opening every profile.
+      </p>
+      <ul class="cs-decisions">
+        <li>List/map segmented control and sort keep control with the user.</li>
+        <li>Trust badges live at the card level, not buried in profiles.</li>
+        <li>Book Now sits inside the card while details stay visible — fast booking and careful evaluation both work.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="10-search-results.png" alt="LocalLoop search results with list map toggle, sort control and provider cards showing price, rating, distance, availability, verification badges and Book Now buttons" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 9. Provider Profile -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">09</span>
+      <h3>Provider Profile</h3>
+      <p>
+        The screen that turns an anonymous listing into a credible provider: name and trust badges up
+        top, an About section explaining experience and approach, service packages directly on the
+        profile, an availability preview for booking momentum, and customer reviews to close the case.
+      </p>
+      <ul class="cs-decisions">
+        <li>Verified Provider and Background Checked badges lead the page.</li>
+        <li>Packages on the profile let evaluation flow straight into action.</li>
+        <li>The availability preview builds momentum without forcing the flow early.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="11-provider-profile.png" alt="LocalLoop provider profile with rating, verified and background checked badges, about section, service packages and customer reviews" />
+      </div>
+    </div>
+  </article>
+
+  <!-- ============ STAGE 3: BOOKING ============ -->
+  <div class="cs-stage">
+    <p class="k mono">Stage 03 — The Booking Flow</p>
+    <h3>Five clear steps from package to confirmation</h3>
+  </div>
+
+  <!-- 10. Package Selection -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">10</span>
+      <h3>Service Package Selection</h3>
+      <p>
+        Scope before schedule. Deep Cleaning and Move-in Cleaning packages each show duration, price,
+        inclusions, and a recommendation label where relevant. Below them sits the LocalLoop Promise:
+        if you're not satisfied, a pro comes back within 24 hours at no extra cost.
+      </p>
+      <ul class="cs-decisions">
+        <li>Inclusions make "what am I paying for?" explicit.</li>
+        <li>The Promise reduces the perceived risk of committing.</li>
+        <li>The Next button stays at the bottom while users compare.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="12-service-package-selection.png" alt="LocalLoop service package selection comparing deep cleaning and move-in cleaning packages with durations, prices, inclusions and the LocalLoop Promise" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 11. Schedule -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">11</span>
+      <h3>Schedule Service</h3>
+      <p>
+        A calendar month with date navigation, available time options, and a sticky summary confirming
+        the selection — "Scheduled for: Nov 14, 2:00 PM (4 hours)" — before continuing to the address.
+        In a booking flow, the chosen time is too important to disappear after scrolling.
+      </p>
+      <ul class="cs-decisions">
+        <li>The sticky confirmation keeps the selection always visible.</li>
+        <li>Time options are large, tappable, and unambiguous.</li>
+        <li>Continue to Address makes the next step explicit.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="19-schedule-service.png" alt="LocalLoop schedule service screen with calendar, available time slots and sticky booking summary showing Nov 14 2:00 PM" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 12. Address -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">12</span>
+      <h3>Address Details</h3>
+      <p>
+        Home services often fail on arrival details, not the service itself. A map preview builds
+        confidence the app has the right area, while structured fields — street address, unit, access
+        instructions, parking notes — capture the gate codes and building quirks providers need.
+      </p>
+      <ul class="cs-decisions">
+        <li>The map confirms location understanding at a glance.</li>
+        <li>Structured fields prevent details getting lost in free text.</li>
+        <li>Access and parking notes reach the provider before arrival.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="13-address-details.png" alt="LocalLoop address details screen with map preview, street address, apartment unit, access instructions and parking notes fields" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 13. Review Booking -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">13</span>
+      <h3>Review Booking</h3>
+      <p>
+        The final checkpoint before payment: provider, service, date and time, address, payment method,
+        promo code, an itemized price breakdown to the total, and the cancellation policy. Deliberately
+        separate from earlier steps so the user gets one calm moment to catch mistakes.
+      </p>
+      <ul class="cs-decisions">
+        <li>Every commitment is summarized on one screen.</li>
+        <li>The total is unmissable — no surprise fees.</li>
+        <li>The cancellation policy is disclosed before, not after, payment.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="14-review-booking.png" alt="LocalLoop review booking screen with service summary, Apple Pay payment method, promo code, price details totaling $90 and cancellation policy" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 14. Confirmation -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">14</span>
+      <h3>Booking Confirmation</h3>
+      <p>
+        After payment, users need reassurance, not just celebration. The success screen shows what was
+        booked — service, provider, date and time, booking ID, total paid — and what to do next: View
+        Booking, Message Provider, plus a confirmation email note.
+      </p>
+      <ul class="cs-decisions">
+        <li>The booking ID makes the commitment feel official and traceable.</li>
+        <li>Next actions keep momentum instead of dead-ending.</li>
+        <li>The email note covers users who want a paper trail.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="15-booking-confirmation.png" alt="LocalLoop booking confirmation with success icon, service and provider details, booking ID, total paid and View Booking and Message Provider actions" />
+      </div>
+    </div>
+  </article>
+
+  <!-- ============ STAGE 4: AFTER BOOKING ============ -->
+  <div class="cs-stage">
+    <p class="k mono">Stage 04 — After the Booking</p>
+    <h3>Support doesn't end at payment</h3>
+  </div>
+
+  <!-- 15. Booking Detail -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">15</span>
+      <h3>Booking Detail</h3>
+      <p>
+        One clear place to track the service: confirmed status, date and time, a service timeline —
+        Booked, Confirmed, Provider En Route, Completed — the provider card with a message shortcut,
+        and the location section. Users understand what's done and what's next without contacting
+        support.
+      </p>
+      <ul class="cs-decisions">
+        <li>The timeline replaces uncertainty with visible progress.</li>
+        <li>Messaging is one tap from the booking context.</li>
+        <li>Status language stays plain and human.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="16-booking-detail.png" alt="LocalLoop booking detail screen with confirmed status, service timeline from booked to completed, provider card and location section" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 16. Chat -->
+  <article class="cs-screen cs-screen--mobile rev">
+    <div class="cs-copy">
+      <span class="num mono">16</span>
+      <h3>Provider Chat</h3>
+      <p>
+        Local services are personal — users need to share small but important details after booking.
+        In the example, the provider confirms the session and asks about focus areas; the user requests
+        extra attention on kitchen tiles and baseboards. The booking card stays pinned at the top so
+        the conversation never loses its context.
+      </p>
+      <ul class="cs-decisions">
+        <li>The pinned booking card anchors the conversation to the appointment.</li>
+        <li>"Active now" status sets response expectations.</li>
+        <li>A safety reminder keeps payments on-platform for protection.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="17-chat-with-provider.png" alt="LocalLoop chat with provider showing pinned booking card, message bubbles about cleaning focus areas and on-platform payment safety reminder" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 17. Rate Service -->
+  <article class="cs-screen cs-screen--mobile">
+    <div class="cs-copy">
+      <span class="num mono">17</span>
+      <h3>Rate Your Service</h3>
+      <p>
+        The review closes the loop and feeds the marketplace's trust engine: star rating, quick
+        experience tags — On Time, Professional, Great Quality, Friendly — a feedback text area, and
+        photo upload. Tags make feedback effortless for users who won't write a long review.
+      </p>
+      <ul class="cs-decisions">
+        <li>Tags lower the effort barrier for honest feedback.</li>
+        <li>Photos add credibility for future customers.</li>
+        <li>Every review strengthens the trust signals in discovery.</li>
+      </ul>
+    </div>
+    <div class="cs-media">
+      <div class="cs-frame">
+        <img src="20-rate-service.png" alt="LocalLoop rate service screen with star rating, experience tags like On Time and Professional, feedback text area and photo upload" />
+      </div>
+    </div>
+  </article>
+
+  <!-- 18+19. Messages / Settings pair -->
+  <article class="cs-screen">
+    <div class="cs-screen-head">
+      <span class="num mono">18–19</span>
+      <div>
+        <h3>Messages Hub &amp; Settings</h3>
+        <p>
+          The messages hub manages every provider conversation with unread counts, search, and previews
+          that include service context — so users know whether a message is about an upcoming
+          appointment, an in-progress service, or a quote. Settings group account, language,
+          notifications, location, payment, and privacy into clean, purpose-driven sections.
+        </p>
+      </div>
+    </div>
+    <div class="cs-pair">
+      <div>
+        <div class="cs-frame">
+          <img src="18-messages.png" alt="LocalLoop messages hub with unread count, search, conversation cards with service status badges and message previews" />
+        </div>
+        <p class="cs-caption mono">Messages — conversations carry service context, not just names.</p>
+      </div>
+      <div>
+        <div class="cs-frame">
+          <img src="21-settings.png" alt="LocalLoop settings screen with account details, language, notifications, location, payment, privacy and security groups and logout" />
+        </div>
+        <p class="cs-caption mono">Settings — sensitive controls grouped and easy to find.</p>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ======================= DESIGN SYSTEM ======================= -->
+<section class="cs-band">
+  <div class="cs-band-inner">
+    <div class="section-head">
+      <p class="section-label mono">Design System <span class="label-line" aria-hidden="true"></span></p>
+      <h2 class="section-title">Bright, simple, and built on trust</h2>
+    </div>
+
+    <div class="cs-cards">
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Color</p>
+        <h3>Blue for action, green for trust</h3>
+        <p>A strong blue drives CTAs, navigation accents, selected states, and booking actions. Green is reserved for trust and safety: verified, background checked, confirmed, protected. Soft pink and off-white backgrounds keep it light.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Typography</p>
+        <h3>Bold where decisions happen</h3>
+        <p>Provider names, service titles, prices, and booking status carry the weight; review counts, distance, and descriptions stay secondary.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Cards</p>
+        <h3>Grouped information everywhere</h3>
+        <p>Provider listings, packages, booking summaries, payment, price details, messages, and settings all use one card system — scannable, contained, consistent.</p>
+      </div>
+      <div class="cs-card">
+        <p class="cs-card-tag mono">Trust Cues</p>
+        <h3>Built in, not bolted on</h3>
+        <p>Verified Professionals, Background Checked, ratings, the LocalLoop Promise, booking IDs, service timelines, and secure-platform messaging repeat across the entire journey.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PRODUCT DECISIONS ======================= -->
+<section class="cs-section">
+  <div class="section-head">
+    <p class="section-label mono label-green">Product Decisions <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Six decisions that shaped the product</h2>
+  </div>
+
+  <div class="cs-rows">
+    <div class="cs-row">
+      <span class="num mono">01</span>
+      <h3>Location with a manual fallback</h3>
+      <p>Location powers relevance, but "Enter Manually" lets users choose their comfort level instead of feeling forced.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">02</span>
+      <h3>Trust at the card level</h3>
+      <p>Verification and background-check labels appear directly in search results, so comparison doesn't require opening every profile.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">03</span>
+      <h3>Package before schedule</h3>
+      <p>Users choose the service scope first, then the time — understanding what they're booking before when.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">04</span>
+      <h3>A final review before confirmation</h3>
+      <p>One summary screen before payment reduces uncertainty and catches mistakes at the moment it matters.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">05</span>
+      <h3>Messaging anchored to the booking</h3>
+      <p>The chat pins a service card at the top so conversations stay tied to the right appointment — vital with multiple bookings.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">06</span>
+      <h3>Close the loop with reviews</h3>
+      <p>Ratings, tags, feedback, and photos turn each completed booking into marketplace trust for the next customer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ACCESSIBILITY ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">Accessibility <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Usable at speed, readable under stress</h2>
+  </div>
+
+  <ul class="cs-bullets">
+    <li>Large, easy-to-tap CTAs throughout the booking flow</li>
+    <li>Search and filters placed near the top of discovery screens</li>
+    <li>High-contrast blue for key actions</li>
+    <li>Trust badges use both text and color, never color alone</li>
+    <li>Booking steps use clear headings and persistent summaries</li>
+    <li>Reviews support both quick tags and written feedback</li>
+  </ul>
+
+  <div class="cs-prose" style="margin-top:30px; max-width:720px;">
+    <p>
+      With more time I would test contrast on secondary gray text, touch targets for small chips,
+      screen reader labels for badges and star ratings, error and empty states, and — most carefully —
+      the calendar, because scheduling is the highest-friction conversion point.
+    </p>
+  </div>
+</section>
+
+<!-- ======================= IMPACT ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">Expected Impact <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Framed as product value, measured honestly</h2>
+  </div>
+
+  <div class="cs-split">
+    <div class="cs-panel">
+      <h3>Expected product value</h3>
+      <ul>
+        <li>Faster discovery of nearby service providers.</li>
+        <li>Higher booking confidence through verification, ratings, and clear pricing.</li>
+        <li>Lower abandonment by breaking booking into understandable steps.</li>
+        <li>Fewer pre-appointment issues through address instructions and messaging.</li>
+        <li>Stronger marketplace trust through reviews and transparency.</li>
+        <li>Better repeat usage through bookings, messages, and settings support.</li>
+      </ul>
+    </div>
+    <div class="cs-panel cs-panel--dark">
+      <h3>Metrics I would track</h3>
+      <ul>
+        <li>Location permission acceptance rate</li>
+        <li>Search → profile → package → booking conversion by step</li>
+        <li>Booking abandonment by step</li>
+        <li>Filter and compare feature usage</li>
+        <li>Message engagement after booking</li>
+        <li>Cancellation, review completion, and repeat booking rates</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NEXT STEPS ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">What I'd Improve Next <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Honest next steps</h2>
+  </div>
+
+  <div class="cs-rows">
+    <div class="cs-row">
+      <span class="num mono">01</span>
+      <h3>Stronger filter screens</h3>
+      <p>A full filter experience: price range, rating, distance, availability, service type, and background-check options.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">02</span>
+      <h3>Empty and error states</h3>
+      <p>No results, unavailable providers, failed payments, expired slots, and disconnected chat.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">03</span>
+      <h3>Provider comparison view</h3>
+      <p>The compare checkboxes deserve a side-by-side screen: price, rating, distance, availability, inclusions, cancellation policy.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">04</span>
+      <h3>Calendar usability</h3>
+      <p>Available versus disabled dates, selected slots, and time-zone handling — tested carefully, since scheduling is the key conversion point.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">05</span>
+      <h3>Cancellation and reschedule flows</h3>
+      <p>Reschedule, cancel, refund policy, and provider delay states on top of the booking detail foundation.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">06</span>
+      <h3>The provider-side experience</h3>
+      <p>A full marketplace needs a provider app for availability, quotes, messages, job status, payments, and reviews.</p>
+    </div>
+    <div class="cs-row">
+      <span class="num mono">07</span>
+      <h3>Test the trust language</h3>
+      <p>Do users actually understand "verified," "background checked," and the "LocalLoop Promise"? Test until they do.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= REFLECTION ======================= -->
+<section class="cs-section" style="padding-top:20px;">
+  <div class="cs-reflection">
+    <p class="section-label mono label-green" style="justify-content:center;">Reflection <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title" style="text-align:center; margin:16px 0 28px;">Trust as part of the whole journey</h2>
+    <div class="cs-prose">
+      <p>
+        LocalLoop combines marketplace discovery, scheduling, payment, messaging, and trust — each
+        complex on its own. The most important decision was to treat trust as part of the full journey:
+        instead of saving it for a single profile page, it repeats across the welcome screen, discovery
+        cards, provider profiles, package selection, booking review, confirmation, messages, and
+        settings.
+      </p>
+      <p>
+        A local service booking flow has to serve two mindsets at once: the user wants to move quickly,
+        and the user wants to feel safe and informed. The final design balances both by keeping the next
+        action clear while surfacing verification, pricing, availability, and provider communication at
+        exactly the right moments.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= MORE CASE STUDIES ======================= -->
+<section class="cs-section" style="padding-top:0;">
+  <div class="section-head">
+    <p class="section-label mono label-green">More Case Studies <span class="label-line" aria-hidden="true"></span></p>
+    <h2 class="section-title">Keep exploring</h2>
+  </div>
+
+  <div class="cs-next-grid">
+    <a class="cs-next-card" href="../treasuryflow_case_study/index.html">
+      <span class="num mono">Case Study 01</span>
+      <h3>TreasuryFlow</h3>
+      <p class="mono">An enterprise treasury command center for cash visibility, approvals, and liquidity risk.</p>
+    </a>
+    <a class="cs-next-card" href="../medtrack-case-study/index.html">
+      <span class="num mono">Case Study 02</span>
+      <h3>MedTrack</h3>
+      <p class="mono">A calmer medication and health management mobile app for everyday patients.</p>
+    </a>
+  </div>
+</section>
+
+<!-- ======================= CTA + FOOTER ======================= -->
+<section class="cs-cta">
+  <h2>Enjoyed this case study?</h2>
+  <p class="mono">I'm open to full-time UI/UX designer roles — let's talk about your product.</p>
+  <div class="cta-actions">
+    <a class="btn btn-light btn-lg" href="../../index.html#contact">Let's Connect</a>
+    <a class="btn btn-dark btn-lg" style="border:1px solid var(--border-dark);" href="../../index.html#projects">Back to Projects</a>
+  </div>
+</section>
+<footer class="cs-footer mono">Sharan © 2026 — LocalLoop · UX Case Study 03</footer>
+
+</body>
+</html>
